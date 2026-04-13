@@ -10,7 +10,6 @@ interface MongooseCache {
 }
 
 declare global {
-  // eslint-disable-next-line no-var -- required for global cache in dev HMR
   var mongooseCache: MongooseCache | undefined;
 }
 
